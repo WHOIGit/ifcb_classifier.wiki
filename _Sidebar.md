@@ -1,7 +1,7 @@
+* Overview
 * Installation
   - local
   - whoi hpc
-* Overview
 * Training a new Model
   - Model Adjustments
   - Dataset Adjustments
@@ -16,3 +16,5 @@
   - class-config
   - dataset-config
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
+* Sosiknas
+  - sftp commands
