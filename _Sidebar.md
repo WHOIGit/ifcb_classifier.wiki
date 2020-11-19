@@ -16,5 +16,4 @@
   - class-config
   - dataset-config
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
-* Sosiknas
-  - sftp commands
+* [SosikNAS](/WHOIGit/ifcb_classifier/wiki/SosikNAS)
