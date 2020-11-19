@@ -16,4 +16,6 @@
   - class-config
   - dataset-config
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
-* [SosikNAS](/WHOIGit/ifcb_classifier/wiki/SosikNAS)
+* Tips
+  - [SLURM and the WHOI HPC](/WHOIGit/ifcb_classifier/wiki/HPC-and-SLURM-Tips) 
+  - [SosikNAS](/WHOIGit/ifcb_classifier/wiki/SosikNAS)
