@@ -15,4 +15,4 @@
   - img-norm
   - class-config
   - dataset-config
-* Dupes Training
+* [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
