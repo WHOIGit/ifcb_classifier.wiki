@@ -2,7 +2,7 @@
 * Installation
   - local
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
-* Training a new Model
+* [Model Training](/WHOIGit/ifcb_classifier/wiki/Training-a-new-Model)
   - Model Adjustments
   - Dataset Adjustments
   - Epoch Parameters
