@@ -1,4 +1,4 @@
-* Overview
+* [Overview](WHOIGit/ifcb_classifier/wiki#overview)
 * Installation
   - local
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
