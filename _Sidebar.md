@@ -1,7 +1,7 @@
 * Overview
 * Installation
   - local
-  - whoi hpc
+  - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
 * Training a new Model
   - Model Adjustments
   - Dataset Adjustments
