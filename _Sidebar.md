@@ -2,7 +2,7 @@
 * Installation
   - local
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
-* [Model Training](/WHOIGit/ifcb_classifier/wiki/Training-a-new-Model)
+* [Model Training](/WHOIGit/ifcb_classifier/wiki/Training-a-Model)
   - [Usage: neuston_net TRAIN](/WHOIGit/ifcb_classifier/wiki/neuston_net-TRAIN)
   - Model Adjustments
   - Dataset Adjustments
