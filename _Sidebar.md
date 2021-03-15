@@ -1,4 +1,4 @@
-* [Overview](WHOIGit/ifcb_classifier/wiki#overview)
+* [Overview](/WHOIGit/ifcb_classifier/wiki#overview)
 * Installation
   - local
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
@@ -8,7 +8,7 @@
   - Epoch Parameters
   - Data Augmentation
   - Output Options
-* Running a Model
+* [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
   - Input Options
   - Output Options
 * Utilities
