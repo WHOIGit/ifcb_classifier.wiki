@@ -27,7 +27,8 @@ SLURM Args:
   --mem-per-cpu MB     Memory to allocate per cpu in MB. Default is 10240MB
   --slurm-log-dir DIR  Directory to save slurm log file to. 
                        Defaults to OUTDIR (as defined by TRAIN or RUN subcommand)
-  --ofile OFILE        Save location for generated sbatch file. Defaults to "{OUTDIR}/{PID}.{JOB_NAME}.sbatch"
+  --ofile OFILE        Save location for generated sbatch file. 
+                       Defaults to "{OUTDIR}/{PID}.{JOB_NAME}.sbatch"
   --dry-run            Create the sbatch script but do not run it
 
 NN Common Args:
