@@ -6,7 +6,7 @@ Please checkout the links on the sidebar to go into more depth on the relevant t
 ## Terminology
 * **IFCB** - [Imaging FlowCytobot](https://www2.whoi.edu/staff/hsosik/ifcb/). A device used to continually record microscope imagery of oceanic plankton. 
 * **bin** - The default output format for an IFCB. A bin is a file containing a collection of plankton images. This project used [pyifcb](https://github.com/joefutrelle/pyifcb.git) for reading ifcb bins.
-* **NN** - Neural Net. A mathematical/computational process of processing data through an interconnected series of nodes. This web of nodes is likened to how neurons in a brain are connected, hence the name.
+* **NN** - Neural Net. A mathematical/computational process of processing data through an interconnected series of nodes. This web of nodes is likened to how neurons in a brain are connected, hence the name. This project uses [PyTorch](https://github.com/pytorch/pytorch) and [pytorch-lightning](https://github.com/PyTorchLightning/pytorch-lightning) 
 * **CNN** - Convolutional Neural Net. A neural net that performs "convolutions" to the data it processes, typically associated with image processing. 
 * **Classification** - the act of associating something into some particular category. In this project we are classifying images of plankton into one of many user-defined categories, for example the plankton's taxonomic group.
 * **class** - a particular category/group/taxa the classification task may ascribe some input to.
