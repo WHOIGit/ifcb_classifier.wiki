@@ -11,9 +11,12 @@ Usages for these different commands are as follows.
 usage: neuston_util.py MAKE_DATASET_CONFIG [-h] [-o OUTFILE] PATH [PATH ...]
 
 positional arguments:
-  PATH                  List of dataset paths. Space deliminated. You may optionally prefix the paths with "n:" where n is an integer
-                        priority value. Lower values are higher priority.Multiple Datasets may have the same priority level. If only some
-                        datasets have priority values, datasets without priority values are designated with the lowers priority level.
+  PATH                  List of dataset paths. Space deliminated. You may optionally prefix the paths with "
+  PATH                  List of dataset paths. Space deliminated. 
+                        You may optionally prefix the paths with "n:" where n is an integer priority value. 
+                        Lower values are higher priority.Multiple Datasets may have the same priority level. 
+                        If only some datasets have priority values, datasets without priority values 
+                        get designated a lower priority level.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -32,18 +35,18 @@ optional arguments:
 ```
 
 ```
-usage: neuston_util.py CALC_IMG_NORM [-h] [--resize N] [--class-config CSV COL] [--class-min MIN] [--class-max MAX] [--batch-size B] SRC
+usage: neuston_util.py CALC_IMG_NORM [-h] [--resize N] [--class-config CSV COL] 
+                                     [--class-min MIN] [--class-max MAX] [--batch-size B] SRC
 
 positional arguments:
   SRC
 
 optional arguments:
-  -h, --help            show this help message and exit
-  --resize N            Default is 299 (for inception_v3)
-  --class-config CSV COL
-                        Skip and combine classes as defined by column COL of a special CSV configuration file
-  --class-min MIN       Exclude classes with fewer than MIN instances. Default is 2
-  --class-max MAX       Limit classes to a MAX number of instances. If multiple datasets are specified with a dataset-configuration csv,
-                        classes from lower-priority datasets are truncated first.
-  --batch-size B        Number of images per minibatch
+  -h, --help              show this help message and exit
+  --resize N              Default is 299 (for inception_v3)
+  --class-config CSV COL  Skip/combine classes as defined by column COL of a CSV configuration file.
+  --class-min MIN         Exclude classes with fewer than MIN instances. Default is 2.
+  --class-max MAX         Limit classes to a MAX number of instances. If multiple datasets are specified via a
+                          dataset-configuration csv, classes from lower-priority datasets are truncated first.
+  --batch-size B          Number of images per minibatch
 ```
