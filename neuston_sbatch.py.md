@@ -20,7 +20,7 @@ optional arguments:
 
 SLURM Args:
   --job-name STR       Job Name that will appear in slurm jobs list. Defaults is "NN"
-  --email EMAIL        Email address to send slurm notifications to. Your default is "sbatchelder@whoi.edu"
+  --email EMAIL        Email address for slurm notifications. The default is "{USERNAME}@whoi.edu"
   --walltime HH:MM:SS  Set Slurm Task max runtime. Default is "24:00:00"
   --gpu-num INT        Number of GPUs to allocate per task. Default is 1
   --cpu-num INT        Number of CPUs to allocate per task. Default is 4
