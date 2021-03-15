@@ -25,7 +25,7 @@ Model Adjustments:
 
 Dataset Adjustments:
   --seed SEED             Set a specific seed for deterministic output & dataset-splitting reproducability.
-  --split T:V             Ratio of images per-class to split randomly into Training and Validation datasets. 
+  --split T:V             Ratio of images per-class to split randomly into Training and Validation datasets.
                           Randomness affected by SEED. Default is "80:20"
   --class-config CSV COL  Skip and combine classes as defined by column COL of a CSV configuration file.
   --class-min MIN         Exclude classes with fewer than MIN instances. Default is 2.
@@ -43,14 +43,14 @@ Augmentation Options:
   Data Augmentation is a technique by which training results may improved by simulating novel input
 
   --flip {x,y,xy,x+V,y+V,xy+V}
-                        Training images have 50% chance of being flipped along the designated axis: 
+                        Training images have 50% chance of being flipped along the designated axis:
                         (x) vertically, (y) horizontally, (xy) either/both. 
                         May optionally specify "+V" to include Validation dataset
 
 Output Options:
   --outdir OUTDIR       Default is "training-output/{TRAINING_ID}"
   --model-id ID         Default is "{date}__{TRAINING_ID}"
-  --epochs-log ELOG     Specify a csv filename. Includes epoch, loss, validation loss, and f1 scores. 
+  --epochs-log ELOG     Specify a csv filename. Includes epoch, loss, validation loss, and f1 scores.
                         Default is "epochs.csv".
   --args-log ALOG       Specify a human-readable yml output filename containing all user-specified 
                         and default training parameters. Default is "args.yml".
