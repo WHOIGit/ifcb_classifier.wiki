@@ -3,18 +3,18 @@
   - local
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
 * [Model Training](/WHOIGit/ifcb_classifier/wiki/Training-a-new-Model)
-  - [neuston_net TRAIN Usage](/WHOIGit/ifcb_classifier/wiki/neuston_net-TRAIN)
+  - [Usage: neuston_net TRAIN](/WHOIGit/ifcb_classifier/wiki/neuston_net-TRAIN)
   - Model Adjustments
   - Dataset Adjustments
   - Epoch Parameters
   - Data Augmentation
   - Output Options
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
-  - [neuston_net RUN Usage](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
+  - [Usage: neuston_net RUN](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
   - Input Options
   - Output Options
 * [Utilities](/WHOIGit/ifcb_classifier/wiki/Utilities)
-  - [neuston_util Usages](/WHOIGit/ifcb_classifier/wiki/neuston_util)
+  - [Usages: neuston_util](/WHOIGit/ifcb_classifier/wiki/neuston_util)
   - img-norm
   - class-config
   - dataset-config
