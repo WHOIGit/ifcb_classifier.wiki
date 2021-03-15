@@ -11,7 +11,7 @@
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
   - Input Options
   - Output Options
-* [Utilities]()
+* [Utilities](/WHOIGit/ifcb_classifier/wiki/Utilities)
   - img-norm
   - class-config
   - dataset-config
