@@ -15,7 +15,7 @@
   - img-norm
   - class-config
   - dataset-config
-* [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch)
+* [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/SLURM-SBATCH-Tool)
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
 * Tips
   - [SLURM and the WHOI HPC](/WHOIGit/ifcb_classifier/wiki/HPC-and-SLURM-Tips) 
