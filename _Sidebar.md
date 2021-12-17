@@ -24,3 +24,5 @@
 * Tips
   - [SLURM and the WHOI HPC](/WHOIGit/ifcb_classifier/wiki/HPC-and-SLURM-Tips) 
   - [SosikNAS](/WHOIGit/ifcb_classifier/wiki/SosikNAS)
+* HPC Patch Notes
+  - [2021-12-02](/WHOIGit/ifcb_classifier/wiki/hpcpatch-1)
