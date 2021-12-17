@@ -6,7 +6,7 @@
   - [Usage: neuston_net TRAIN](/WHOIGit/ifcb_classifier/wiki/neuston_net-TRAIN)
   - Model Adjustments
   - Dataset Adjustments
-  - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/train_epoch-parameters)
+  - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-epoch_parameters)
   - Data Augmentation
   - Output Options
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
