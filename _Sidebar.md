@@ -4,9 +4,9 @@
   - [whoi hpc](/WHOIGit/ifcb_classifier/wiki/Installation:-WHOI-HPC)
 * [Training a Model](/WHOIGit/ifcb_classifier/wiki/Training-a-Model)
   - [Usage: neuston_net TRAIN](/WHOIGit/ifcb_classifier/wiki/neuston_net-TRAIN)
-  - [Model Adjustments](/WHOIGit/ifcb_classifier/wiki/TRAIN-model_parameters)
-  - Dataset Adjustments
-  - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-epoch_parameters)
+  - [Model Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-model_params)
+  - [Dataset Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params)
+  - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-epoch_params)
   - Data Augmentation
   - Output Options
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
