@@ -43,6 +43,6 @@ _Opinion: for ifcb images, image normalization training gains are marginal and n
 
 _Note: for ifcb images MEAN and STD values of 0.667 and 0.161 respectively are appropriate. Single values for each are fine since the images are grayscale._
 
-To calculate MEAN and STD, consider using `neuston_util.py CALC_IMG_NORM` (see [neuston_util.py usage](/WHOIGit/ifcb_classifier/wiki/neuston_util))
+To calculate MEAN and STD, consider using [`neuston_util.py CALC_IMG_NORM`](/WHOIGit/ifcb_classifier/wiki/UTIL-IMG_NORM))
 
 
