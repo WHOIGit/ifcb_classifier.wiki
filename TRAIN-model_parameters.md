@@ -1,3 +1,0 @@
-* --untrain
-* --img-norm
-* --metadata ?
