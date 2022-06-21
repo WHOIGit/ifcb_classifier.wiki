@@ -4,7 +4,7 @@ Specifying a dataset is done via the **SRC** positional argument
 
 `SRC` may be a Dataset Directory, or a Dataset CSV.
 * Dataset Directory - a directory who's sub-directories are the dataset's class labels. Images in these sub-directories are used for training and validation.
-* Dataset CSV - a csv file that specifies multiple Dataset Directories, and how classes from each ought be combined. For more details, including how to create a dataset CSV, see [neuston_util.py MAKE_DATASET_CONFIG](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
+* Dataset CSV - a csv file that specifies multiple Dataset Directories, and how classes from each ought be combined. For more details, including how to create a dataset CSV, see [`neuston_util.py MAKE_DATASET_CONFIG`](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
 
 
 ## Dataset Parameters
@@ -38,6 +38,6 @@ _Note: if other input parameters differ, then the output of Trainings with same 
 `SRC` may be further adjusted at runtime, allowing a user to rename, combine, skip, and limit certain classes.
 * `--class-min` sets a minimum number of instances required for a given class to be included during training. Images in excluded classes are not used during training and excluded classes do not feature in the list of possible output classes.
 * `--class-max` randomly truncates the number of instances for all classes / on a per-class basis to the specified maximum integer.
-* `--class-config` allows for class names to be combined, renamed, and skipped via a CSV-file and specified configuration COLumn header. See [neuston_util MAKE_CLASS_CONFIG](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG) for more details.
+* `--class-config` allows for class names to be combined, renamed, and skipped via a CSV-file and specified configuration COLumn header. See [`neuston_util.py MAKE_CLASS_CONFIG`](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG) for more details.
 
  
