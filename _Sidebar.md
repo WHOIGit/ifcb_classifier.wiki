@@ -7,8 +7,8 @@
   - [Model Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-model_params)
   - [Dataset Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params)
   - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-epoch_params)
-  - Data Augmentation
-  - Output Options
+  - [Data Augmentation](/WHOIGit/ifcb_classifier/wiki/TRAIN-data_augmentation)
+  - [Output Options](/WHOIGit/ifcb_classifier/wiki/TRAIN-output_options)
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
   - [Usage: neuston_net RUN](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
   - Input Options
