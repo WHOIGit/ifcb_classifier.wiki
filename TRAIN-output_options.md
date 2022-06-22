@@ -61,14 +61,52 @@ Besides the model and the log files, one (or more) results file is produced by n
 Where FNAME is result file's filename, and SERIES is a list of possible values and statistics to include. 
 
 #### FNAME Output Format 
-FNAME recognizes `.mat`, `.h5` and `.json` as viable output formats. Additionally, `{epoch}` is recognized as a valid formatting tag; this would allows for the results of multiple epochs or best-epochs or to be later be compared. 
+FNAME recognizes `.mat`, `.h5` and `.json` as viable output formats (matlab, hdf5, and json respectively). Additionally, `{epoch}` is recognized as a valid formatting tag; this allows for the results of multiple epochs to later be compared. 
 
-#### Available SERIES to include in results file
-* `` - 
-* `` - 
+#### Automatic SERIES
+These Series are always included in a results file
+* `model_id` - the MODEL-ID of the trained model
+* `timestamp` - the timestamp the model training was initiated
+* `class_labels` - the list of `m` class labels. The order of this list is consistent with all further per-class list orderings
+* `input_classes` - the list of `n` true input classes, as integer indices corresponding to its respective `class_labels` label
+* output_classes - the list of `n` predicted output classes, also as integer indices
+
+#### Optional SERIES that may be specified
+These Series must be specified in order to be included in a results file when `--results` is manually invoked.
+* `image_basenames` - list of `n` image filenames as determined by `SRC` and runtime dataset configurations
+* `image_fullpaths` - as above, except the images' fullpaths are used
+* `output_scores` - An `n`-by-`m` matrix of scores, where `n` is number of inputs/images, and `m` is the number of classes. Values for a given image are softmaxed such that their sum equals 1; higher values indicate a higher classification confidence score from the model.
+* `output_winscores` - A list of the highest classification confidence score for each image.
+* `confusion_matrix` - An `m`-by-`m` matrix comparing image true labels vs. predicted labels. 
+* `classes_by_{count|f1|recall|precision}` ... - list of classes as ordered by count, f1 score, recall score, or precision score.
+  * `classes_by_count`
+  * `classes_by_f1`
+  * `classes_by_recall`
+  * `classes_by_precision` 
+* `{f1|recall|precision}_{macro|weighted|perclass}` - f1, recall, or precision score by macro averaging, weighted averaging, or perclass ("samples" averaging mode in sklearn). See [sklearn.metrics.f1_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html) for more details.
+  * `f1_macro`
+  * `f1_weighted`
+  * `f1_perclass`
+  * `recall_macro`
+  * `recall_weighted`
+  * `recall_perclass`
+  * `precision_macro`
+  * `precision_weighted`
+  * `precision_perclass`
+* `{counts|val_counts|train_counts}_perclass` - list of counts (total, or for the training or validation dataset) on a per-class basis.
+  * `counts_perclass` 
+  * `val_counts_perclass` 
+  * `train_counts_perclass` 
+
 
 #### Creating multiple result files
-You may want to do this to output different file formats at the same time, and-or specify different series to different files. 
---> show how
+It is possible to invoke the `--results` flag multiple times, each time allowing the user to specify a new results FNAME and set of SERIES. This may be used to output multiple different file formats at the same time, and-or to specify a different set of series for different files. 
 
+##### Example
+The flags `--results short_results.json --results full_results.h5 image_fullpaths output_scores` would result in two files being generated. 
+* `short_results.json` - only contains model_id, timestamp, class_labels, input_classes, output_classes (the always-included series)
+* `full_results.h5` - would additionally contain the large n-by-m matrix of scores and the n-length list of image fullpaths.
+
+#### Default behavior
+If `--results` is not specified at runtime, by default neuston_net TRAIN acts as though it were specified as `--results results.mat image_basenames output_scores counts_perclass confusion_matrix f1_perclass f1_weighted f1_macro`. 
 
