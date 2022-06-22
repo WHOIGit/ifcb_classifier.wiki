@@ -33,7 +33,7 @@ Output Options:
 
 
 ### Output Directory (`--outdir`)
-Outdir specifies the output directory for all media produced by a neuston_net TRAIN. It defaults to "training-output/{TRAINING_ID}". If the directory path is not an absolute path, the directory path is considered to be relative to the current working directory neuston_net.py was invoked from. If the directory specified doesn't exist, it will be created.
+`OUTDIR` specifies the output directory for all media produced by a neuston_net TRAIN. It defaults to "training-output/{TRAINING_ID}". If the directory path is not an absolute path, the directory path is considered to be relative to the current working directory neuston_net.py was invoked from. If the directory specified doesn't exist, it will be created.
 
 Available formatting tags are: 
 * `{TRAIN_DATE}` - the date training was initiated in "YYYY-MM-DD" format.
@@ -113,5 +113,10 @@ The flags `--results short_results.json --results full_results.h5 image_fullpath
 #### Default behavior
 If `--results` is not specified at runtime, by default neuston_net TRAIN acts as though it were specified as `--results results.mat image_basenames output_scores counts_perclass confusion_matrix f1_perclass f1_weighted f1_macro`. 
 
-### Other created files that do not have manual/flaggable options
-* <incomplete>
+### Other Files
+These files do no have manual/flaggable options.
+* `training_images.list` - list of training images
+* `validation_images.list` - list of validation images
+* `chkpts/` - a directory of best-epoch checkpoints. The checkpoint files are interoperable with the final .ptl file.
+* `logs/default/version_0` - contains runtime versions of `args.yml` and `epochs.csv` (named `hparams.yaml` and `metrics.csv` respectively here). Upon completion of a Training, these two files are copied and renamed into the main `OUTDIR` directory. If a training with the same `OUTDIR` directory is started, the "version" number is incremented and a new version directory is created. Other files in the `OUTDIR` directory will be overwritten.
+
