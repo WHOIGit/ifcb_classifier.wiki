@@ -40,7 +40,7 @@ Available formatting tags are:
 
 
 ### Model ID (`--model-id`)
-The filename as well as the internally stored name of the output model. 
+The filename as well as the internally stored name of the output model. Model ID can further be used as a formatting tag during _neuston_net RUN_.
 By default this is "{TRAIN_DATE}__{TRAINING_ID}". This will result in a model file with a filename such as `2021-12-21__SomeParticularTrainingName.ptl`
 
 Available formatting tags are: 
@@ -48,8 +48,27 @@ Available formatting tags are:
 * `{TRAINING_ID}` - the training id specified by the 3rd neuston_net TRAIN positional argument (`neuston_net.py TRAIN SRC MODEL TRAINING_ID`)
 
 
-### Logs (`--epochs-log` and `--args-log`) 
-Nothing terribly interesting here
+### Logs (`--args-log` and `--epochs-log`)
+* `args.yml` - The Args log is a yaml file that captures the input parameters of a training run. The filename can be changed using the `--args-log` flag.
+* `epochs.csv` - The Epochs log is a csv file that captures the performance (loss for training and validation datasets) of a model across its training epochs. The filename can be changed using the `--epochs-log` flag.
 
-### Results File
-Lots to write about here!
+
+### Results File (`--results`)
+Besides the model and the log files, one (or more) results file is produced by neuston_net TRAIN. A results file features the classification output of the model's best-epoch against the Validation dataset, as well as many other possible summary statistics. The output flag follows the following pattern:
+
+> `--results FNAME [SERIES ...]`
+
+Where FNAME is result file's filename, and SERIES is a list of possible values and statistics to include. 
+
+#### FNAME Output Format 
+FNAME recognizes `.mat`, `.h5` and `.json` as viable output formats. Additionally, `{epoch}` is recognized as a valid formatting tag; this would allows for the results of multiple epochs or best-epochs or to be later be compared. 
+
+#### Available SERIES to include in results file
+* `` - 
+* `` - 
+
+#### Creating multiple result files
+You may want to do this to output different file formats at the same time, and-or specify different series to different files. 
+--> show how
+
+
