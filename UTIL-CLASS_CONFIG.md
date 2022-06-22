@@ -71,3 +71,13 @@ optional arguments:
   -h, --help            show this help message and exit
   -o OUTFILE            Specify an output file. If unset, outputs to stdout.
 ```
+
+#### Misc.
+A [Dataset Configuration CSV](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG) and Class Config CSV may be used in conjunction. First, the Dataset Configuration CSV should be generated and edited as desired; it represents a novel Dataset. Then, use the Dataset Configuration CSV (instead of a Dataset Directory) to generate the baseline Class Config CSV.
+
+eg: `neuston_util.py MAKE_CLASS_CONFIG path/to/D1D2_config.csv -o D1D2_classconfig.csv`
+
+From there, edit Class Config CSV as usual. The final training command would look like as follows:
+
+eg: `neuston_net.py TRAIN path/to/D1D2_config.csv inception_v3 SomeTrainingID --class-config D1D2_classconfig.csv CONFIG1`
+
