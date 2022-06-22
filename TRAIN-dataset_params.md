@@ -1,5 +1,5 @@
 ## Datasets
-Specifying a dataset is done via the **SRC** positional argument
+Specifying a dataset is done via the **SRC** positional argument of neuston_net TRAIN
 > `neuston_net.py TRAIN SRC MODEL TRAINING_ID`
 
 `SRC` may be a Dataset Directory, or a Dataset CSV.
