@@ -11,6 +11,7 @@ Output Options:
                         Default is "epochs.csv".
   --args-log ALOG       Specify a human-readable yml output filename containing all user-specified 
                         and default training parameters. Default is "args.yml".
+  --onnx                Additionally output an onnx version of the model.
   --results FNAME [SERIES ...]
                         FNAME: Specify a validation-results filename or pattern. 
                                Valid patterns are: "{epoch}". Accepts .json .h5 and .mat file formats.
@@ -47,6 +48,8 @@ Available formatting tags are:
 * `{TRAIN_DATE}` - the date training was initiated in "YYYY-MM-DD" format.
 * `{TRAINING_ID}` - the training id specified by the 3rd neuston_net TRAIN positional argument (`neuston_net.py TRAIN SRC MODEL TRAINING_ID`)
 
+### ONNX (`--onnx`)
+By including this flag, an .onnx version of the model will be created alongside the .ptl model. [ONNX](https://github.com/onnx/onnx#readme) is a widely-supported open-source format for AI/ML model inferencing.
 
 ### Logs (`--args-log` and `--epochs-log`)
 * `args.yml` - The Args log is a yaml file that captures the input parameters of a training run. The filename can be changed using the `--args-log` flag.
@@ -110,3 +113,5 @@ The flags `--results short_results.json --results full_results.h5 image_fullpath
 #### Default behavior
 If `--results` is not specified at runtime, by default neuston_net TRAIN acts as though it were specified as `--results results.mat image_basenames output_scores counts_perclass confusion_matrix f1_perclass f1_weighted f1_macro`. 
 
+### Other created files that do not have manual/flaggable options
+* <incomplete>
