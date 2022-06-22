@@ -59,9 +59,6 @@ The resultant dataset will feature the following classes:
 * Unknown_B - from D2's `unknown1`
 
 
-**_Note:_** dataset configuring occurs at runtime _before_ any further class changes are made by [`--class-config`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max)
-
-
 ### Making a baseline Dataset Config CSV using `neuston_util.py`
 A baseline dataset config csv for a given set of Dataset Directories can be generated using `neuston_util.py MAKE_DATASET_CONFIG`. 
 The command automatically generates the first-column of all available classes across the specified datasets, and populates the dataset columns with `1`'s (class appears in this dataset) and `0`'s (class does-not feature in this dataset). Although a baseline dataset config csv can be used as-is, it is up to the user to review and further edit the csv to make sure class-names and class-exclusions are satisfactory. 
@@ -84,9 +81,13 @@ optional arguments:
   -o OUTFILE            Specify an output file. If unset, outputs to stdout.
 ```
 
+### Misc.
+A Dataset Config CSV may be used in `neuston_util.py MAKE_CLASS_CONFIG` to create a baseline Class Config CSV suitable for use in the `--class-config` argument. 
+
+Dataset configuring occurs at runtime _before_ any further class changes are made by [`--class-config`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max), `--class-min`, or `--class-max` (but see Dataset Priority below for details).
 
 ### Dataset Priority
-Dataset Priority only comes into play when the [`--class-max`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max) flag is used to cap class-instances to some maximum count. When `--class-max` is invoked, it is sometimes desirable to prioritize inclusion of samples from one dataset over another. This is noted in a dataset config csv in the dataset-column headers as an integer-and-colon prefix (eg `1:` or `2:`), where smaller values have higher priority. 
+Dataset Priority only comes into play when [`--class-max`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max) is used to cap class-instances to some maximum count. When `--class-max` is invoked, it is sometimes desirable to prioritize inclusion of samples from one dataset over another. This is noted in a dataset config csv in the dataset-column headers as an integer-and-colon prefix (eg `1:` or `2:`), where smaller values have higher priority. 
 
 Consider the following example where:
 * The header from `D1-D2_config.csv` is modified to `, 1:path/to/D1, 2:path/to/D2`
