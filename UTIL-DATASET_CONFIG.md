@@ -82,7 +82,7 @@ optional arguments:
 ```
 
 ### Misc.
-A Dataset Config CSV may be used in `neuston_util.py MAKE_CLASS_CONFIG` to create a baseline Class Config CSV suitable for use in the `--class-config` argument. 
+A Dataset Config CSV may be used by `neuston_util.py MAKE_CLASS_CONFIG` to create a baseline Class Config CSV suitable for use in the `--class-config` argument. See [here](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG#misc). 
 
 Dataset configuring occurs at runtime _before_ any further class changes are made by [`--class-config`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max), `--class-min`, or `--class-max` (but see Dataset Priority below for details).
 
