@@ -13,9 +13,6 @@ usage: neuston_util.py MAKE_DATASET_CONFIG [-h] [-o OUTFILE] PATH [PATH ...]
 positional arguments:
   PATH                  List of dataset paths. Space deliminated. 
                         You may optionally prefix the paths with "n:" where n is an integer priority value. 
-                        Lower values are higher priority.Multiple Datasets may have the same priority level. 
-                        If only some datasets have priority values, datasets without priority values 
-                        get designated a lower priority level.
 
 optional arguments:
   -h, --help            show this help message and exit
