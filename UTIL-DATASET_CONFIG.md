@@ -1,7 +1,7 @@
 ## Dataset Config CSV
 A Dataset Config CSV allows for the combining of two or more Dataset Directories at runtime. This is advantageous as it allows data from multiple datasets to be used without the need to manually move or innumerable small image files around or fuss with minor class-directory name differences. A Dataset Config CSV is used by specifying it as the `SRC` in `neuston_net.py SRC MODEL TRAIN_ID`.
 
-Consider the following example Dataset Directories `D1` & `D2`, and the Dataset Config CSV `D1-D2_config.csv`.
+Consider the following example Dataset Directories `D1` & `D2`, and the Dataset Config CSV `D1D2_config.csv`.
 
 ```
 path/to/
@@ -20,7 +20,7 @@ path/to/
    └─ bad/
 ```
 
-```D1-D2_config.csv
+```D1D2_config.csv
         ,   path/to/D1,    path/to/D2
   amoeba,       Amoeba,             0
   Amoeba,            0,             1
@@ -67,7 +67,7 @@ The command automatically generates the first-column of all available classes ac
 * Cells with `0`'s should not be edited.
 
 #### Example Usage
-`./neuston_util.py MAKE_DATASET_CONFIG path/to/D1 path/to/D2 -o baseline_D1-D2_config.csv`
+`./neuston_util.py MAKE_DATASET_CONFIG path/to/D1 path/to/D2 -o D1D2_config.csv`
 
 ```
 usage: neuston_util.py MAKE_DATASET_CONFIG [-h] [-o OUTFILE] PATH [PATH ...]
@@ -90,7 +90,7 @@ Dataset configuring occurs at runtime _before_ any further class changes are mad
 Dataset Priority only comes into play when [`--class-max`](/WHOIGit/ifcb_classifier/wiki/TRAIN-dataset_params#classification-configuring---class-config---class-min---class-max) is used to cap class-instances to some maximum count. When `--class-max` is invoked, it is sometimes desirable to prioritize inclusion of samples from one dataset over another. This is noted in a dataset config csv in the dataset-column headers as an integer-and-colon prefix (eg `1:` or `2:`), where smaller values have higher priority. 
 
 Consider the following example where:
-* The header from `D1-D2_config.csv` is modified to `, 1:path/to/D1, 2:path/to/D2`
+* The header from `D1D2_config.csv` is modified to `, 1:path/to/D1, 2:path/to/D2`
 * amoeba from D1 has 6000 samples
 * Amoeba from D2 has 6000 samples
 * Diatom from D1 has 12000 samples
