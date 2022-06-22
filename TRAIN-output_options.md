@@ -108,7 +108,7 @@ It is possible to invoke the `--results` flag multiple times, each time allowing
 ##### Example
 The flags `--results short_results.json --results full_results.h5 image_fullpaths output_scores` would result in two files being generated. 
 * `short_results.json` - only contains model_id, timestamp, class_labels, input_classes, output_classes (the always-included series)
-* `full_results.h5` - would additionally contain the large n-by-m matrix of scores and the n-length list of image fullpaths.
+* `full_results.h5` - would additionally contain the large `n`-by-`m` matrix of scores and the `n`-length list of image fullpaths.
 
 #### Default behavior
 If `--results` is not specified at runtime, by default neuston_net TRAIN acts as though it were specified as `--results results.mat image_basenames output_scores counts_perclass confusion_matrix f1_perclass f1_weighted f1_macro`. 
