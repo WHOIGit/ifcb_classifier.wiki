@@ -15,9 +15,9 @@
   - Output Options
 * [Utilities](/WHOIGit/ifcb_classifier/wiki/Utilities)
   - [Usages: neuston_util](/WHOIGit/ifcb_classifier/wiki/neuston_util)
+  - [dataset-config](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
+  - [class-config](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG)
   - img-norm
-  - class-config
-  - dataset-config
 * [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/SLURM-SBATCH-Tool)
   - [neuston_sbatch Usage](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch)
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
