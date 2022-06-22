@@ -31,7 +31,7 @@ unknown1,        Unknown_A, Unknown_B
    other,            0,             0
      bad,            0,             0
 ```
-Note the following properies common to all Dataset Config CSVs:
+Note the following properties common to all Dataset Config CSVs:
 * The first column bears all the possible class names from the Dataset Directories one seeks to combine. 
   * Class names are case sensitive and duplicate names are invalid.
   * The very first cell may be left blank. It is of no consequence.
