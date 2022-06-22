@@ -6,13 +6,13 @@ Consider the following example Dataset Directories `D1` & `D2`, and the Dataset 
 ```
 path/to/
 └─ D1/
-   ├─ Amoeba/
+   ├─ amoeba/
    ├─ Diatom/
    ├─ Ciliate/
    ├─ unknown1/
    └─ bad/
 └─ D2/
-   ├─ amoeba/
+   ├─ Amoeba/
    ├─ Diatom/
    ├─ Euglena/
    ├─ unknown1/
@@ -22,8 +22,8 @@ path/to/
 
 ```D1-D2_config.csv
         ,   path/to/D1,    path/to/D2
-  amoeba,            0,        Amoeba
-  Amoeba,            1,             0
+  amoeba,       Amoeba,             0
+  Amoeba,            0,             1
   Diatom,            1,             1
  Ciliate,            1,             0
  Euglena,            0,             1
@@ -43,7 +43,7 @@ Note the following properies common to all Dataset Config CSVs:
 * **Text** in a dataset column cell **renames** and **includes** the class, possibly allowing it to be combined with a class from a different dataset.
 
 The example Dataset Config CSV above: 
-1. Renames `amoeba` to `Amoeba` from D2, so as to match D1. The Amoeba classes from D1 and D2 combine.
+1. Renames `amoeba` to `Amoeba` from D1, so as to match D2. The Amoeba classes from D2 and D1 combine.
 0. Includes the `Diatom` class from both D1 and D2, combining them
 0. `Ciliate` and `Euglena` only appear in D1 and D2 respectively. In this csv they are both included. A `0` must be placed in any dataset column that a class does not belong to. 
 0. `unknown1` from D1 and D2 represents two different unknown species which happen to have the same placeholder labels in the two datasets. The config csv here renames the class on a per-dataset basis such that they do not conflict.
