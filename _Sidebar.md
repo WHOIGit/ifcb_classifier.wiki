@@ -9,10 +9,7 @@
   - [Epoch Parameters](/WHOIGit/ifcb_classifier/wiki/TRAIN-epoch_params)
   - [Data Augmentation](/WHOIGit/ifcb_classifier/wiki/TRAIN-data_augmentation)
   - [Output Options](/WHOIGit/ifcb_classifier/wiki/TRAIN-output_options)
-* [Running a Model](/WHOIGit/ifcb_classifier/wiki/Running-a-Model)
-  - [Usage: neuston_net RUN](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
-  - Input Options
-  - Output Options
+* [Running a Model](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
 * [Utilities](/WHOIGit/ifcb_classifier/wiki/Utilities)
   - [Usages: neuston_util](/WHOIGit/ifcb_classifier/wiki/neuston_util)
   - [Combining Datasets](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
