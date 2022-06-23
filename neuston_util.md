@@ -5,7 +5,7 @@ The commands are:
 * `MAKE_CLASS_CONFIG`: Creates a default class-config csv file.
 * `CALC_IMG_NORM`: Calculate the MEAN and STD of dataset for image normalizing.
 
-Usages for these different commands are as follows.
+These tools all run on the CPU. Usages for these different commands are as follows.
 
 ```
 usage: neuston_util.py MAKE_DATASET_CONFIG [-h] [-o OUTFILE] PATH [PATH ...]
