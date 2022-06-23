@@ -17,7 +17,7 @@
   - [Usages: neuston_util](/WHOIGit/ifcb_classifier/wiki/neuston_util)
   - [Combining Datasets](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
   - [Class Config CSVs](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG)
-  - Intensity Normalization
+  - [Intensity Normalization](/WHOIGit/ifcb_classifier/wiki/UTIL-IMG_NORM)
 * [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/SLURM-SBATCH-Tool)
   - [neuston_sbatch Usage](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch)
 * [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
