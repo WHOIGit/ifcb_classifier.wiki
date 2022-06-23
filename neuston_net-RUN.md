@@ -1,3 +1,8 @@
+## Running a Trained Model
+Once a .ptl model is trained with `neuston_net TRAIN`, it can be used with `neuston_net RUN` to perform inference on ifcb bins and unlabeled images. As output, the command creates one or more classification result files containing the each image's determined class, confidence score, and other run/model metadata.
+
+### Usage
+
 `neuston_net.py RUN path/to/DATA path/to/MODEL RUN_ID`
 
 ```
@@ -28,3 +33,12 @@ optional arguments:
                         By default, if an OUTFILE exists already the associated bin is not reprocessed.
 
 ```
+
+### Running Inference on IFCB Bins
+...
+
+
+### Running Inference on Images
+...
+
+
