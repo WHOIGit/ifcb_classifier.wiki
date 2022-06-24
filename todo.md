@@ -16,6 +16,7 @@
   * comparative validation performance plots and summaries
   * framework for running multiple models for comparison
   * Creation of a common "test set" per Dataset
+* automated and improved dupes training/feedback
 * unit testing 🙃
 
 
