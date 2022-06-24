@@ -10,12 +10,13 @@
   - [Data Augmentation](/WHOIGit/ifcb_classifier/wiki/TRAIN-data_augmentation)
   - [Output Options](/WHOIGit/ifcb_classifier/wiki/TRAIN-output_options)
 * [Running a Model](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN)
+  - [Usage: neuston_net RUN](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN#Usage)
 * [Utilities](/WHOIGit/ifcb_classifier/wiki/neuston_util)
   - [Combining Datasets](/WHOIGit/ifcb_classifier/wiki/UTIL-DATASET_CONFIG)
   - [Class Config CSVs](/WHOIGit/ifcb_classifier/wiki/UTIL-CLASS_CONFIG)
   - [Intensity Normalization](/WHOIGit/ifcb_classifier/wiki/UTIL-IMG_NORM)
-* [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch)
-* [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings)
+* [SLURM SBATCH Tool](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch) ⊛
+* [Dupes Training](/WHOIGit/ifcb_classifier/wiki/Dupes:-Training-Dataset-Corrections-via-Iterative-Trainings) ⊛
 * Tips
   - [SLURM and the WHOI HPC](/WHOIGit/ifcb_classifier/wiki/HPC-and-SLURM-Tips) 
   - [SosikNAS](/WHOIGit/ifcb_classifier/wiki/SosikNAS)
