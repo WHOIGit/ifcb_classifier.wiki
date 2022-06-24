@@ -12,7 +12,7 @@ Please checkout the links on the sidebar to go into more depth on the relevant t
 * **class** - a particular category/group/taxa the classification task may ascribe some input to.
 * **model** - in this context, a model is a CNN which can perform a desired image-classification task. Creating a good model involves iterative training.
 * **training-dataset** and **validation dataset**- labeled data used to train a model.
-* **Dataset Directory** - A directory who's immediate sub-directories represent classes. The image files within these class-directories are the data used during training and correspond to their respective class.
+* **Dataset Directory** - A directory who's immediate sub-directories represent classes. The image files within these class-directories are the data used during training and correspond to their respective class. Also knows as "labeled data".
 * **HPC** - High Performance Computer. Typically an institution-owned cluster of computers with lots of computing power.
 * **SLURM** - a task-queuing program typically used to manage jobs submitted to an HPC.
 * **SBATCH** - a command for submitting slurm sbatch job-scripts to SLURM
@@ -24,9 +24,10 @@ CNN image classification is a two step process. A model must first be trained on
 Model training is a computationally intensive process. Although the core CNN model training/running processes in this project may run on various platforms, many of the features are designed to leverage the computational resource of the WHOI HPC.
 
 ### User-Command Files
-* `neuston_net.py` - This program is used to train and run image-classification models.
-* `neuston_sbatch.py` - This program is used to streamline the process of submitting `neuston_net` commands to a SLURM-enabled computer using SBATCH.
-* `neuston_util.py` - This program is used to create default configuration templates and calculate values in support of a model training.
+* `neuston_net.py` - This program is used to [TRAIN](/WHOIGit/ifcb_classifier/wiki/Training-a-Model) and [RUN](/WHOIGit/ifcb_classifier/wiki/neuston_net-RUN) image-classification models.
+* [`neuston_sbatch.py`](/WHOIGit/ifcb_classifier/wiki/neuston_sbatch) - This program is used to streamline the process of submitting `neuston_net` commands to a SLURM-enabled computer using SBATCH.
+* [`neuston_util.py`](/WHOIGit/ifcb_classifier/wiki/neuston_util) - This program is used to create default configuration templates and calculate values in support of a model training.
+* `neuston_onnx.py` - This program is used to convert trained models to the more portable `.onnx` format. It can also run onnx models.
 * Other `neuston_*.py` files, ie  `neuston_callback.py` `neuston_data.py` `neuston_models.py`, are not user-accessible.
 
 ### Directories
