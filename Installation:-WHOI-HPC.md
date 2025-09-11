@@ -12,5 +12,5 @@ All installation commands are to be run from a terminal.
     * You can ensure modules load when you login with `module initadd anaconda`
 0. `conda activate ifcbnn`
     * If you get prompted with "`conda init <SHELL_NAME>`" select `bash` for your shell-name. You will have to log out of poseidon (`exit`), log back in, and navigate back to this DIR install directory.
-0. `pip install git+https://github.com/joefutrelle/pyifcb.git`
+0. `pip install git+https://github.com/joefutrelle/pyifcb.git@v1.2`
 0. DONE! Your installation is ready to go. You can test that things were installed correctly by doing `python neuston_net.py --help`. The help screen/documentation should appear.
